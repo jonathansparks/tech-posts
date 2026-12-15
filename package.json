@@ -1,0 +1,13 @@
+{
+  "name": "job-radar",
+  "version": "0.1.0",
+  "description": "Personal job search tool: fetch, filter, score and rank job postings.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

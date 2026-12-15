@@ -1,0 +1,13 @@
+# Secrets: real keys live only in .env
+.env
+
+# Private: my real resume (resume.example.md is committed instead)
+resume.md
+
+# Generated files
+data/
+output/
+*.sqlite
+
+# Installed packages (recreated by npm install)
+node_modules/
