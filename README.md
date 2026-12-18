@@ -1,4 +1,4 @@
-# job-radar
+# tech-posts
 
 A personal job search tool. It pulls job postings from public job-board APIs
 (Greenhouse, Lever, Ashby, and later JSearch), stores them in SQLite, filters out

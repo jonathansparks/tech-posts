@@ -1,5 +1,5 @@
 {
-  "name": "job-radar",
+  "name": "tech-posts",
   "version": "0.1.0",
   "description": "Personal job search tool: fetch, filter, score and rank job postings.",
   "private": true,

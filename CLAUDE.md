@@ -1,4 +1,4 @@
-# job-radar
+# tech-posts
 
 Personal job search tool. Pulls postings from public ATS APIs, stores them in SQLite,
 applies hard filters, scores survivors with the Anthropic API against my rubric,
@@ -19,7 +19,7 @@ I'm a beginner with git and Claude Code. I know some JavaScript/Node.js.
 - `src/`: app logic. `src/sources/` has one file per job source.
 - `scripts/`: the commands I run (`npm run fetch`, `npm run daily`, ...). Keep them thin and put the logic in `src/`.
 - `test/` and `test/fixtures/`: tests and saved sample API responses.
-- `data/job-radar.sqlite`: the database (gitignored).
+- `data/tech-posts.sqlite`: the database (gitignored).
 - `output/`: generated digests (gitignored).
 
 ## Stack
