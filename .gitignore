@@ -1,5 +1,11 @@
 # Secrets: real keys live only in .env
 .env
+# Also ignore variants like .env.local, but keep the safe template
+.env.*
+!.env.example
+# Key/certificate files
+*.pem
+*.key
 
 # Private: my real resume (resume.example.md is committed instead)
 resume.md
